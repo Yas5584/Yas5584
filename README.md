@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I am Yash Sharma
 
-<!--
-**Yas5584/Yas5584** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer working in AI/ML, Generative AI and backend development.
 
-Here are some ideas to get you started:
+I build Python and Node.js APIs, RAG applications with LangChain/LangGraph, and full-stack products with React and PostgreSQL.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+- **ResumeAI** — compares a resume with a job description, shows keyword match and a similarity score, gives improvement suggestions, and rewrites the resume for that job description with an LLM.
+- **Medical Chatbot** — RAG chatbot built with LangChain and vector search.
+- **Self-Healing Classification DAG** — LangGraph workflow with validation, conditional routing, retries and fallback logic.
+
+## Skills
+
+Python, JavaScript, Node.js, Express.js, React, FastAPI, Flask, PostgreSQL, MongoDB, LangChain, LangGraph, RAG, LLMs, REST APIs, Docker, Git
